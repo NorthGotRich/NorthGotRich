@@ -41,3 +41,4 @@ I’m working on a modernized take on the development environment, a desktop ass
 ![Grok Bot](https://img.shields.io/badge/xAI-Grok_Bot-33343B)
 ![Kimi](https://img.shields.io/badge/Kimi-454E85)
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-415BA8)
+![Z.ai GLM](https://img.shields.io/badge/Z.ai-GLM-4F46A5)
