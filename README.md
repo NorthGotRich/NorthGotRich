@@ -1,20 +1,11 @@
 # North
 
-I build tools for running AI agents and seeing what they’re doing: what’s working, what’s stuck, and how much it costs. I also build research software for markets and valuation.
+I build software for working with AI agents and researching markets. I’m especially interested in tools that make it easier to steer long-running work, see what’s happening, and decide what to do next.
 
-## Building
+## In the works
 
-**[aitop](https://github.com/NorthGotRich/aitop)** brings system load, local coding agents, token burn, and provider limits into one terminal dashboard. It’s open source, runs on macOS, and has a Windows x64 preview for system and process monitoring.
+I’m working on a few larger projects: an agent-first development workspace, a desktop assistant that follows you across apps, and tools for understanding session health and model usage. They’re still in private development. More soon.
 
-[![aitop preview release v0.1.0](https://img.shields.io/badge/preview-v0.1.0-2d7867)](https://github.com/NorthGotRich/aitop/releases/tag/v0.1.0) [![aitop MIT license](https://img.shields.io/badge/license-MIT-555555)](https://github.com/NorthGotRich/aitop/blob/main/LICENSE)
+## Languages I work with
 
-I’m also working on a coding workspace for agent crews and a floating Mac assistant that stays with you as you switch apps. The common thread: make it easy to see what an agent is doing, approve changes, and steer the work without leaving your workflow.
-
-## Markets and research
-
-- **[valuation-models](https://github.com/NorthGotRich/valuation-models)** — teaching notebooks for financial statements, DCF, comparable companies, LBOs, and sum-of-the-parts valuation.
-- **[rx](https://github.com/NorthGotRich/rx)** — a Rust research workspace for CSV panels, trailing statistics, and plotting notebooks.
-- **[support-resistance-zones](https://github.com/NorthGotRich/support-resistance-zones)** — a TradingView Pine Script v6 indicator for support and resistance zones.
-- **[Monte-Carlo-Simulation](https://github.com/NorthGotRich/Monte-Carlo-Simulation)** — simulation work with [Cursor setup](https://github.com/NorthGotRich/Monte-Carlo-Simulation/pull/3) and [output-handling notes](https://github.com/NorthGotRich/Monte-Carlo-Simulation/pull/2).
-
-[Browse my public repositories](https://github.com/NorthGotRich?tab=repositories)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-24292F?logo=rust&logoColor=white) ![Pine Script](https://img.shields.io/badge/Pine_Script-4D5AC2)
