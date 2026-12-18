@@ -1,6 +1,6 @@
 # North
 
-I build software for working with AI agents and researching markets. I’m especially interested in tools that make it easier to steer long-running work, see what’s happening, and decide what to do next.
+I build software and explore AI, security research, and finance. In AI, I’m interested in how people steer agents and tell whether they’re making progress. In security, I’m drawn to how software behaves outside its expected inputs. In finance, I focus on markets, valuation, and the assumptions behind the numbers.
 
 ## In the works
 
