@@ -4,13 +4,9 @@
 
 I build software that helps people run AI agents, see what they’re doing, and stay in control of long-running work. I’m also interested in how software behaves outside its expected inputs, and in markets, valuation, and the assumptions behind a model.
 
-### In the works
+### Coming Soon
 
-I’m working on a development workspace for coding agents, a desktop assistant that follows you across apps, and tools for tracking session health and model usage. The larger projects are still in private development. More soon.
-
-### How I work
-
-I work from the terminal and editor, switch between models as the task calls for it, and use logs and repeatable checks to tell whether a change actually helped. For agent workflows, I care about being able to see what ran, what it used, and where to step in.
+I’m working on a modernized take on the development environment, a desktop assistant that exists across your workspaces, and tools for tracking session health and model usage. The larger projects are still in private development. More soon.
 
 ### Languages & tools
 
