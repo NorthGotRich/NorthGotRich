@@ -1,4 +1,4 @@
-# North
+## North
 
 I build software and explore AI, security research, and finance. In AI, I’m interested in how people steer agents and tell whether they’re making progress. In security, I’m drawn to how software behaves outside its expected inputs. In finance, I focus on markets, valuation, and the assumptions behind the numbers.
 
