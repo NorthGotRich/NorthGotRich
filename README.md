@@ -2,7 +2,7 @@
 
 **AI tooling · Security research · Finance**
 
-I build software that helps people run AI agents, see what they’re doing, and stay in control of long-running work. I’m also interested in how software behaves outside its expected inputs, and in markets, valuation, and the assumptions behind a model.
+I build software that helps people run AI agents, see what they’re doing, and stay in control of long-running work. I also dabble in financial model.
 
 ### Coming Soon
 
