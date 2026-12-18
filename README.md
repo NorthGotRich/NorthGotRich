@@ -17,14 +17,10 @@ I work from the terminal and editor, switch between models as the task calls for
 **Languages**
 
 ![Rust](https://img.shields.io/badge/Rust-24292F?logo=rust&logoColor=white)
-![C](https://img.shields.io/badge/C-51699C?logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+![C and C++](https://img.shields.io/badge/C%20%2F%20C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-E85735?logo=swift&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-427B37?logo=gnubash&logoColor=white)
-![Pine Script](https://img.shields.io/badge/Pine_Script-4D5AC2)
 
 **Editor, terminal & delivery**
 
@@ -40,7 +36,6 @@ I work from the terminal and editor, switch between models as the task calls for
 ![Node.js](https://img.shields.io/badge/Node.js-446E3F?logo=nodedotjs&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-7054AF?logo=uv&logoColor=white)
 ![Cargo](https://img.shields.io/badge/Cargo-5C493D?logo=rust&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-376C59?logo=cmake&logoColor=white)
 
 **AI tooling**
 
