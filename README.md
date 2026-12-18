@@ -2,7 +2,7 @@
 
 **AI tooling · Security research · Finance**
 
-I build tools that help people use AI effectively without giving up control. I want agents to be easy to steer, their work easy to inspect, and their results easy to verify. I’m also interested in cybersecurity research and financial modeling.
+I build tools that help people use AI effectively without giving up control. I want agents to be easy to orchestrate. I also dabble in cybersecurity research and financial modeling.
 
 ### Coming Soon
 
